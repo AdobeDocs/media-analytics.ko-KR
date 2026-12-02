@@ -17,10 +17,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: beb51916dece77213e1b7346573c4377d62d2b2c
+source-git-commit: bad0ecbec0828ba29bd2dc151644c08aab9d2a01
 workflow-type: tm+mt
-source-wordcount: '202'
-ht-degree: 6%
+source-wordcount: '199'
+ht-degree: 7%
 ---
 
 # 컨텐츠 세그먼트
@@ -34,7 +34,7 @@ ht-degree: 6%
 | 보고 시스템 | 소스 |
 | --- | --- |
 | Adobe Analytics | [[!UICONTROL 미디어 코어]](/help/reporting/setup/analytics-reporting.md)이(가) 활성화되면 컨텍스트 데이터 `a.media.segment`에서 자동으로 수집됩니다. |
-| Customer Journey Analytics | [`xdm.mediaReporting.sessionDetails.segment`](https://experienceleague.adobe.com/ko/docs/experience-platform/xdm/data-types/session-details-reporting) |
+| Customer Journey Analytics | [`xdm.mediaReporting.sessionDetails.segment`](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/data-types/session-details-reporting) |
 | 데이터 피드 | `videosegment`, `post_videosegment` |
 | Audience Manager | `c_contextdata.a.media.segment` |
 
@@ -44,4 +44,4 @@ ht-degree: 6%
 
 ## 차원 항목
 
-각 항목은 세션 중에 표시되는 플레이헤드 값을 포함하는 문자열 범위입니다(예: `[0-5]`, `[5-10]`, `[10-15]`). 세부 기간은 5분으로 고정됩니다.
+각 항목은 재생 세션 중에 표시되는 최소 및 최대 재생 헤드 값을 경계로 하는 문자열 범위입니다.
